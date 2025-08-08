@@ -1,0 +1,5 @@
+COMP501|Programming 1|15|None
+COMP502|Programming 2|15|COMP501
+STAT501|Statistics 1|15|None
+DATA601|Intro to Data Science|15|STAT501
+COMP611|Algorithms & Data Structures|15|COMP502
